@@ -1,7 +1,7 @@
 # react-native-shadow-box 📦
 
 [![npm version](https://img.shields.io/npm/v/react-native-shadow-box.svg)](https://www.npmjs.com/package/react-native-shadow-box)
-[![license](https://img.shields.io/npm/l/react-native-shadow-box.svg)](https://github.com/your-repo/react-native-shadow-box/blob/main/LICENSE)
+[![license](https://img.shields.io/npm/l/react-native-shadow-box.svg)](https://github.com/senthalan2/react-native-shadow-box/blob/main/LICENSE)
 [![platforms](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-lightgrey.svg)](#)
 [![React Native](https://img.shields.io/badge/React%20Native-0.83%2B-blue.svg)](#)
 
